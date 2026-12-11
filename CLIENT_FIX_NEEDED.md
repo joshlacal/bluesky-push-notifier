@@ -1,5 +1,7 @@
 # Client-Side Fix Required
 
+> Historical instructions for the retired push notifier. For current services, see the [repository guide](README.md).
+
 ## The Problem
 
 The client has logic that prevents sending attestation when it has an existing key, even during new registration.

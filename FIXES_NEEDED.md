@@ -1,5 +1,7 @@
 # Critical Fixes Applied and Remaining Work
 
+> Historical instructions for the retired push notifier. For current services, see the [repository guide](README.md).
+
 ## Session Summary
 
 ### Problem Identified

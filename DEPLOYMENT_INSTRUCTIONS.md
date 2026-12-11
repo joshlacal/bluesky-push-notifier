@@ -1,5 +1,7 @@
 # App Attest Fix - Deployment Instructions
 
+> Historical instructions for the retired push notifier. For current services, see the [repository guide](README.md).
+
 ## Quick Deploy
 
 ```bash

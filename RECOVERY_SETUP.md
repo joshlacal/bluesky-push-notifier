@@ -1,5 +1,7 @@
 # Automatic Recovery Setup
 
+> Historical instructions for the retired push notifier. For current services, see the [repository guide](README.md).
+
 This system now has multiple layers of automatic recovery to prevent the issues that caused your 4-day notification outage:
 
 ## 1. SystemD Service Recovery (Implemented)
