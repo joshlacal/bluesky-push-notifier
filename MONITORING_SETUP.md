@@ -1,5 +1,7 @@
 # Monitoring Setup for Bluesky Push Notifier
 
+> Historical instructions for the retired push notifier. For current services, see the [repository guide](README.md).
+
 ## Overview
 
 An automated monitoring system has been deployed to ensure the firehose consumers remain healthy and automatically recover from failures.
